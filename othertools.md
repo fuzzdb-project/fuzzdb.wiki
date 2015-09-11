@@ -18,6 +18,8 @@ sqlbrute - ms-sql and oracle - http://www.justinclarke.com/archives/2006/03/sqlb
 
 **proxy**
 
+owasp zap (recommended, has fuzzdb plugin) https://github.com/zaproxy
+
 burp suite http://portswigger.net/
 
 cat http://www.contextis.co.uk/resources/tools/cat/
