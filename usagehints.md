@@ -9,10 +9,3 @@
   * Introducing FuzzDB https://blog.mozilla.org/security/2013/08/16/introducing-fuzzdb/
   * Using FuzzDB for testing website security https://blog.mozilla.org/security/2014/03/25/using-fuzzdb-for-testing-website-security/
 
-**File and Directory Discovery**
-
-  * Interesting new way to identify directories that exist http://soroush.secproject.com/blog/2010/05/new-method-role-of-the-%E2%80%9C%E2%80%9D-character-in-mapping-the-website-directories/
-
-
-
-
