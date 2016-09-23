@@ -7,4 +7,5 @@
   * Burp Intruder docs http://portswigger.net/intruder/help.html
   * Burp Suite with Google Android Emulator http://cktricky.blogspot.com/2010/04/android-emulator-burpsuite.html
   * Pentesting with Burp Suite presentation https://repo.zenk-security.com/Techniques%20d.attaques%20%20.%20%20Failles/Pentesting%20With%20Burp%20Suite.pdf
+  * Burp extension for non-HTTP traffic https://github.com/summitt/Burp-Non-HTTP-Extension
 
